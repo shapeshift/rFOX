@@ -177,7 +177,7 @@ const processEpoch = async () => {
     'Please update the rFOX Wiki (https://github.com/shapeshift/rFOX/wiki/rFOX-Metadata) and notify the DAO accordingly. Thanks!',
   )
   warn(
-    'Important: CURRENT_EPOCH_METADATA_IPFS_HASH must be updated in web (https://github.com/shapeshift/web/blob/develop/src/pages/RFOX/constants.ts).',
+    'Important: RFOX_METADATA_IPFS_HASH must be updated on the unchained proxy deployment (Railway env var).',
   )
 }
 
@@ -217,7 +217,7 @@ const update = async () => {
     'Please update the rFOX Wiki (https://github.com/shapeshift/rFOX/wiki/rFOX-Metadata) and notify the DAO accordingly. Thanks!',
   )
   warn(
-    'Important: CURRENT_EPOCH_METADATA_IPFS_HASH must be updated in web (https://github.com/shapeshift/web/blob/develop/src/pages/RFOX/constants.ts).',
+    'Important: RFOX_METADATA_IPFS_HASH must be updated on the unchained proxy deployment (Railway env var).',
   )
 }
 
@@ -235,7 +235,7 @@ const migrate = async () => {
     'Please update the rFOX Wiki (https://github.com/shapeshift/rFOX/wiki/rFOX-Metadata) and notify the DAO accordingly. Thanks!',
   )
   warn(
-    'Important: CURRENT_EPOCH_METADATA_IPFS_HASH must be updated in web (https://github.com/shapeshift/web/blob/develop/src/pages/RFOX/constants.ts).',
+    'Important: RFOX_METADATA_IPFS_HASH must be updated on the unchained proxy deployment (Railway env var).',
   )
 }
 

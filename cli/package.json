@@ -33,5 +33,16 @@
     "@wagmi/cli": "^2.1.15",
     "tsx": "^4.15.6",
     "typescript": "^5.4.4"
+  },
+  "resolutions": {
+    "**/@cosmjs/tendermint-rpc/axios": "0.36.0",
+    "**/@osmonauts/lcd/axios": "0.36.0",
+    "**/bnb-javascript-sdk-nobroadcast/axios": "0.36.0",
+    "**/request/form-data": "2.5.7",
+    "**/request/qs": "6.17.2",
+    "**/@ethersproject/providers/ws": "7.5.16",
+    "viem/ws": "8.23.4",
+    "**/bnb-javascript-sdk-nobroadcast/crypto-js": "4.2.0",
+    "elliptic": "6.6.1"
   }
 }
